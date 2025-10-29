@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--loading the adafruitIo library-->
+    <script src="https://cdn.jsdelivr.net/gh/methio/adafruitIO-class@latest/index.js"></script>
+    <!--load the script file-->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!--label is a description-->
+    <div>
+        <label 
+            for="color-input"
+            >Give me  a color pleaseeeee -></label>
+            <!--input is a text box , field to fill in-->
+        <input 
+            type="text"
+            size="10"
+            id="color-input"
+            >
+
+        <button id="button-color">Get your color!</button>
+    </div>
+    <div>
+        <p>My temperature is °C <span id="temperature-display">20</span></p>
+        <button id="button-temperature"> Set current temperature</button>
+    </div>
+
+<!-- shopping list-->
+ <label for="input-list">Add a shopping item</label>
+ <input 
+    id="input-list"
+    type="text"
+    size="10"
+>
+
+<button id="button-list">Create item</button>
+
+    <ul id="container-list">
+        <!--add dynamic li elements-->
+        
+
+    </ul>
+
+
+</body>
+</html>
