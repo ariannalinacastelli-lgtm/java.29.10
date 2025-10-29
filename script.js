@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", function(){
 
 //create our own adafruitIO object
 
-const IO = new AdafruitIO("arianna2345", "aio_MScO99ycsgQY1LW51Z0AxGzz3EfN");
+const IO = new AdafruitIO("username", "password");
 
 //CODE TO RUN WEHN THE HTML PAGE IS LOADed
 const buttonColor = document.getElementById("button-color");
@@ -47,7 +47,7 @@ buttonTemperature.addEventListener("click", function(){
         const newListItem = document.getElementById("input-list");
         console.log(newListItem.value);
         const containerList = document.getElementById("container-list");
-        containerList.innerHTML += `<li>${newListItem.value}<\li>`;
+        containerList.innerHTML += `<li>${newListItem.value}</li>`;
     });
 
 });
